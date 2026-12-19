@@ -1,0 +1,3 @@
+# 本项目零第三方依赖：全部题目只用 Python 自带功能（print / input / 循环 / 列表 / random 等）。
+# 保留本文件是 Python 工程的惯例；将来若引入第三方库，把库名写在这里，
+# 然后运行 pip install -r requirements.txt 即可安装。

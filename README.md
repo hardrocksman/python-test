@@ -7,6 +7,8 @@
 ```
 python-test/
 ├── README.md               ← 本文件
+├── check_env.py            ← 环境体检：第一次使用前运行一次
+├── requirements.txt        ← 依赖清单（本项目零依赖，仅作工程惯例）
 ├── level1_warmup/          ← 001–010 热身：print、input、变量、运算
 ├── level2_branching/       ← 011–025 分支：if / elif / else、and / or / not
 ├── level3_loops/           ← 026–045 循环：for / while、range、break、continue
@@ -17,6 +19,14 @@ python-test/
 ```
 
 文件名 = 题号 + 英文题名，如 `042_guess_number.py` 是「猜数字游戏」；对应答案为 `answers/042_guess_number_answer.py`。
+
+## 环境初始化（第一次使用前做一次）
+
+1. **安装 Python**：到 python.org → Downloads 下载安装。Windows 安装时务必勾选「Add python.exe to PATH」；macOS 直接安装官方包（会自带 IDLE 编辑器）。本项目不需要安装任何第三方库。
+2. **运行环境体检**：终端里执行 `python3 check_env.py`（Windows 用 `python check_env.py`），或用 IDLE 打开 check_env.py 按 F5。它会检查 Python 版本、验证程序能运行、核对 100 题 + 100 份答案是否完整、并对全部文件做语法检查。四项都显示 √ 就说明环境就绪。
+3. **开始做题**：从 `level1_warmup/001_intro_card.py` 开始。
+
+注意：没装 Python 就双击 .py 文件是打不开的（或被记事本打开）——先完成第 1 步，再用 IDLE 或终端运行。
 
 ## 怎么做题（三步）
 
